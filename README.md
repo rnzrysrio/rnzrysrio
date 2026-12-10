@@ -59,11 +59,12 @@ Responsible for developing and maintaining systems focused on:
 
 ### Current Systems
 - WAGI Revive System
-- IWGMS Case Management Mobile System
+- Integrated Walang Gutom Management System (IWGMS)
 
----
-
-## Projects
+### Projects
+- Case Management Mobile App
+- Onboarding KYC Mobile App
+- Re-KYC Mobile App
 
 ### Buildhub Seller
 Marketplace seller-side system developed during internship at **8Box Solutions**.
